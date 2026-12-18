@@ -1,0 +1,16 @@
+{
+    "model_config_list": [
+        {
+            "config": {
+                "name": "OpenVINO/gemma-4-12B-it-int4-ov",
+                "base_path": "/models/OpenVINO/gemma-4-12B-it-int4-ov"
+            }
+        },
+        {
+            "config": {
+                "name": "OpenVINO/Qwen3-Embedding-0.6B-int8-ov",
+                "base_path": "/models/OpenVINO/Qwen3-Embedding-0.6B-int8-ov"
+            }
+        }
+    ]
+}
