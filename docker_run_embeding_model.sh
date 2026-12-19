@@ -7,7 +7,7 @@ set +a
 
 # Get the environment variables
 PORT=${PORT:-7001}
-SOURCE_MODEL=${SOURCE_MODEL:-llmware/llama-3.1-instruct-ov}
+SOURCE_MODEL=${SOURCE_MODEL:-OpenVINO/Qwen3-Embedding-0.6B-int8-ov}
 TASK_TYPE=${TASK_TYPE:-text_generation}
 GPU_or_CPU=${GPU_or_CPU:-GPU}
 
