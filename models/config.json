@@ -7,9 +7,26 @@
             }
         },{
             "config": {
+                "name": "OpenVINO/gemma-4-12B-it-int4-ov",
+                "base_path": "/models/OpenVINO/gemma-4-12B-it-int4-ov"
+            }
+        },{
+            "config": {
                 "name": "OpenVINO/Qwen3.5-2B-int4-ov",
                 "base_path": "/models/OpenVINO/Qwen3.5-2B-int4-ov"
             }
         }
-    ]
+    ],
+    "monitoring": {
+    "metrics": {
+        "enable": true,
+        "metrics_list": [
+            "ovms_graph_loaded",
+            "ovms_current_graphs",
+            "ovms_requests_accepted",
+            "ovms_requests_success",
+            "ovms_requests_fail"
+        ]
+        }
+    }
 }
