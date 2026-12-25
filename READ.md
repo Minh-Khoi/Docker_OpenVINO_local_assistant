@@ -6,7 +6,7 @@ This guide provides instructions on how to set up and run the OpenVINO Model Ser
 
 - **General OpenVINO Models**: [Hugging Face Models](https://huggingface.co/models?library=openvino&sort=trending)
 - **Recommended OpenVINO Models**: [OpenVINO Models on Hugging Face](https://huggingface.co/OpenVINO/models)
-- **Text Generation Models**: [Text Generation Models on Hugging Face](https://huggingface.co/models?pipeline_tag=text-generation&library=openvino&sort=trending)
+- **Conversation Models**: [Conversation Models on Hugging Face](https://huggingface.co/models?library=openvino&other=conversational&sort=modified)
 
 ## Option 1: Compose the Whole Bash/Docker Script and Run Directly on Ubuntu Terminal (or Git Bash)
 
